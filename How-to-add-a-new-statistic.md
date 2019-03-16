@@ -1,6 +1,6 @@
 When running `python3 src/index.py`, every `.html` file that starts with `stat-` is going to be listed in the main page. So what it takes is to create a file with the content of the statistics named `stat-{foo}.html`.
 
-This is the process followed is order to use the automated page creation available.
+This is the process followed in order to use the automated page creation available.
 Every file that starts with `stat-` in [src/](https://github.com/campos20/wca-statistics/tree/master/src) generates a page with statistics (a `stat-{foo}.html`).
 
 1. Create a python3 program and name it `src/stat-{foo}.py`
